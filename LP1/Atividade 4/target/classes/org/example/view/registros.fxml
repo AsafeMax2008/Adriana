@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" spacing="14" stylesheets="@application.css" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.controller.RegistrosController">
+   <padding>
+      <Insets bottom="24" left="32" right="32" top="24" />
+   </padding>
+   <Label styleClass="page-title" text="Registros salvos" />
+   <Label styleClass="page-subtitle" text="Selecione um registro para ver os detalhes, editar ou excluir." />
+   <HBox alignment="CENTER" spacing="8">
+      <TextField fx:id="txtBusca" onAction="#pesquisar" prefWidth="360" promptText="Pesquisar nos registros..." />
+      <Button onAction="#pesquisar" text="Pesquisar" />
+   </HBox>
+   <SplitPane dividerPositions="0.43" maxWidth="1000" VBox.vgrow="ALWAYS">
+      <ListView fx:id="listaRegistros" />
+      <TextArea fx:id="txtDetalhes" editable="false" wrapText="true" />
+   </SplitPane>
+   <HBox alignment="CENTER" spacing="10">
+      <Button fx:id="btnEditar" onAction="#editar" styleClass="primary-button" text="Editar selecionado" />
+      <Button fx:id="btnExcluir" onAction="#excluir" styleClass="danger-button" text="Excluir selecionado" />
+      <Button onAction="#novoCadastro" text="Voltar ao formulário" />
+      <Button onAction="#voltarMenu" text="Menu" />
+   </HBox>
+</VBox>

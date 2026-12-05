@@ -1,0 +1,94 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f6f7f9;
+}
+
+.label {
+    -fx-text-fill: #293241;
+}
+
+.page-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.page-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #667085;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #344054;
+}
+
+.button {
+    -fx-background-color: #e6e6e6;
+    -fx-background-radius: 4px;
+    -fx-text-fill: #333333;
+    -fx-padding: 7px 12px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #d8d8d8;
+}
+
+.primary-button {
+    -fx-background-color: #e6e6e6;
+    -fx-text-fill: #333333;
+}
+
+.primary-button:hover {
+    -fx-background-color: #d8d8d8;
+}
+
+.danger-button {
+    -fx-background-color: #e6e6e6;
+    -fx-text-fill: #333333;
+}
+
+.danger-button:hover {
+    -fx-background-color: #d8d8d8;
+}
+
+.crud-actions .button {
+    -fx-min-width: 88px;
+}
+
+.form-pane .text-field,
+.form-grid .text-field {
+    -fx-pref-width: 260px;
+    -fx-pref-height: 34px;
+}
+
+.text-field,
+.text-area,
+.list-view {
+    -fx-background-radius: 5px;
+    -fx-border-color: #cfd6df;
+    -fx-border-radius: 5px;
+}
+
+.root .text-area,
+.root .list-view {
+    -fx-pref-width: 780px;
+    -fx-max-width: 900px;
+}
+
+.text-area {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}

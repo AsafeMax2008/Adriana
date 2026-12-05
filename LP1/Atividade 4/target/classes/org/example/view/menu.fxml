@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="16" stylesheets="@application.css" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.controller.MenuController">
+   <padding>
+      <Insets bottom="36" left="40" right="40" top="36" />
+   </padding>
+   <Label styleClass="page-title" text="Qual atividade você deseja executar?" />
+   <Button maxWidth="420" minHeight="42" onAction="#abrirLojaDeRoupas" prefWidth="420" styleClass="primary-button" text="1 - Loja de roupas" />
+   <Button maxWidth="420" minHeight="42" onAction="#abrirCiclismoNaTrilha" prefWidth="420" styleClass="primary-button" text="2 - Ciclismo na trilha" />
+   <Button maxWidth="420" minHeight="42" onAction="#abrirMascarasAfricanas" prefWidth="420" styleClass="primary-button" text="3 - Máscaras africanas" />
+   <Button maxWidth="420" minHeight="42" onAction="#abrirPenteadosDeManga" prefWidth="420" styleClass="primary-button" text="4 - Penteados de mangá" />
+   <Button maxWidth="420" minHeight="42" onAction="#abrirTemperatura" prefWidth="420" styleClass="primary-button" text="5 - Temperatura" />
+   <Button maxWidth="420" minHeight="42" onAction="#abrirCompra" prefWidth="420" styleClass="primary-button" text="6 - Compra com desconto" />
+</VBox>
